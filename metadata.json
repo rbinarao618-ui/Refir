@@ -1,0 +1,6 @@
+{
+  "name": "Effectdroid",
+  "description": "Real-time Android audio effects rack with reverb, autotune, phaser, bitrate crusher, and quick accessibility toggle without Screen Recording.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

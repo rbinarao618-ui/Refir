@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Effectdroid</string>
+    <string name="qs_tile_label">Effectdroid FX</string>
+    <string name="notification_channel_name">Real-Time Audio FX</string>
+    <string name="notification_channel_desc">Persistent quick toggle for Effectdroid audio processing</string>
+    <string name="notification_title_active">Effectdroid Active</string>
+    <string name="notification_title_bypassed">Effectdroid Bypassed</string>
+    <string name="notification_action_toggle_off">Bypass FX</string>
+    <string name="notification_action_toggle_on">Enable FX</string>
+    <string name="notification_action_next_preset">Next Preset</string>
+    <string name="cd_master_toggle">Master Effects Toggle</string>
+    <string name="cd_play_pause">Play or pause studio monitor</string>
+    <string name="cd_studio_header">Anodized modular audio studio rack backdrop</string>
+</resources>
